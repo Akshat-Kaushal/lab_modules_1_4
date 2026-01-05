@@ -1,0 +1,3 @@
+admin logged in
+system running
+admin logged out

@@ -1,0 +1,32 @@
+Command: mkdir documents
+Explanation: This commands creates a directory inside the home directory.
+
+Command: cd documents
+	 touch plan.txt
+Explanation: The cd command moves into the documents directory, and touch creates an empty file named plan.txt
+
+Command: echo "Project reminder: Complete Linux lab and upload to GitHub." > plan.txt
+	 cat plan.txt
+Explanation: echo command writes a sample project note into plan.txt, and cat command confirms that the content was added perfectly.
+
+Command: ls -l plan.txt
+Explanation: This command displays file permissions, ownerships and timestamps, confirming that plan.txt is owned by the user account.
+
+Command: cp plan.txt plan_copy.txt
+	 ls
+Explanation: cp commands creates a duplicate of plan.txt named plan_copy.txt. ls command displays the content and lists.
+
+Command: mv documents project_documents
+Explanation: This command renames the documents directory to project_documents to better reflect the project scope.
+
+Command: mkdir project_documents/archive
+Explanation: This command creates an archive subdirectory inside project_documents.
+
+Command: mv project_documents/plan_copy.txt project_documents/archive/
+Explanation: This command moves plan_copy.txt into the archive folder.
+
+Command: ls -lR project_documents
+Explanation: This command lists all files nad folders inside project_documents recursively, displaying the complete directory structure.
+
+Command: realpath project_documents/archive/plan_copy.txt
+Explanation: This command displays the full absolute path of plan_copy.txt after it was moved into the archive directory. 
