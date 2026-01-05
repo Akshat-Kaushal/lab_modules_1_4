@@ -1,0 +1,34 @@
+Command: uptime
+Explanation: This command shows how long the system has been running.
+
+Command: ps -u $USER
+Explanation: This command lists all processes owned by the user manual.
+
+Command: ps -u $USER --sort=-%cpu | head
+Explanation: This command shows the process using the highest CPU.
+
+Command: sleep 600 &
+	 jobs
+Explanation: This command runs a process in the background and verifies it is running.
+
+Command:  ps -o pid,ni,cmd -C sleep
+          renice +5 -p 8656
+          ps -o pid,ni,cmd -p 865 
+Explanation: This command changes the priority of a running process
+
+Command: -h
+Explanation: This command displays memory usage in human-readable format.
+
+Command: df -h ~
+Explanation: This command shows disk usage of the filesystem containing my home directory.
+
+Command: echo $SHELL
+Explanation: This command displays the shell currently in use.
+
+Command: uname -a > system_report.txt
+	 cat system_report.txt
+Explanation: This command redirects system information into a file and verifies it.
+
+Command: sudo apt install ncdu -y
+	 ncdu ~
+Explanation: ncdu provides an interactive view of disk usage, showing which directories consume the most space.

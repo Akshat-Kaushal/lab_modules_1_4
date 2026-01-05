@@ -1,0 +1,36 @@
+Command: mkdir screenshots
+	 nano commands_and_explanations.txt
+Explanations: mkdir creates a directory screenshots for Question3. nano commands open the GNU nano text editor.
+
+Command: echo "Sample data for links" > ~/sample_data.txt
+Explanation: This command creates a file in home directory named sample_data.txt
+
+Command: ln ~/sample_data.txt ~/sample_hard.txt
+Explanation: This command creates a hard link that points to the same file data.
+
+Command: ln -s ~/sample_data.txt ~/sample_soft.txt
+Explanations: This command creates a symbolic link that points to the file path.
+
+Command: ls -li ~/sample_data.txt ~/sample_hard.txt ~/sample_soft.txt
+Explanation: This command displays inode numbers of the files for comparison.
+
+For Inode Analysis: sample_data.txt and sample_hard.txt share the same inode because hard links reference the same file data. sample_soft.txt has a different inode because it stores a path reference.
+
+Command: stat ~/sample_data.txt
+Explanation: This command displays detailed file metadata including permissions and timestamps
+
+Command: du -sh ~
+Explanation: This command shows total disk usage of my home directory.
+
+Command: du -sh ~/*
+Explanation: This command shows the size of each file and folder in my home directory.
+
+Command: rm ~/sample_soft.txt
+	 cat ~/sample_data.txt
+Explanation: This command deletes the symbolic link and confirms the original file still exists.
+
+Command: du -ah ~ | head
+	 df -h
+	 df -Th
+Explanation: du shows file-level disk usage, while df shows filesystem-level disk space and type.
+
